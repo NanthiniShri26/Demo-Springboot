@@ -7,7 +7,7 @@ import jakarta.validation.constraints.NotBlank;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NonNull;
-
+// Something added for git practice
 @Entity
 @Data
 
